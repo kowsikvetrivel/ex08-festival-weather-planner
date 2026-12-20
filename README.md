@@ -17,5 +17,7 @@ Pick a date from a mini calendar to see the weather forecast and the festival sc
 
 Weather data by [Open-Meteo](https://open-meteo.com/), which needs no API key. The festival schedule is sample data.
 
+**Lab record:** [Ex08_Festival_Weather_Planner.pdf](Ex08_Festival_Weather_Planner.pdf)
+
 ---
 25ITC11 Web Frameworks lab, Experiment 8
