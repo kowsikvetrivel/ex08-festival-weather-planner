@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Festival Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Erode Festival Planner</h1>
+  <p>Pick a date to see the weather and the festival schedule.</p>
+
+  <main>
+    <section class="card">
+      <div class="month-bar">
+        <button id="prev" aria-label="Previous month">&lsaquo;</button>
+        <h2 id="monthName"></h2>
+        <button id="next" aria-label="Next month">&rsaquo;</button>
+      </div>
+      <div class="grid week-names">
+        <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+      </div>
+      <div class="grid" id="days"></div>
+      <p class="note">The forecast covers the next 16 days. Other dates are greyed out.</p>
+    </section>
+
+    <div>
+      <section class="card">
+        <h2>Weather</h2>
+        <div id="weatherBox" aria-live="polite">Weather forecast will appear here.</div>
+      </section>
+      <section class="card">
+        <h2>Schedule</h2>
+        <div id="scheduleBox">Festival schedule will appear here.</div>
+      </section>
+    </div>
+  </main>
+
+  <footer>Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>

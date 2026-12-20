@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; max-width: 900px; margin: 0 auto; padding: 20px 16px; color: #222; background: #fff8ee; }
+h1 { margin: 0; color: #9a3412; }
+h2 { margin: 0 0 10px; font-size: 20px; }
+main { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+.card { padding: 16px; margin-bottom: 16px; border: 1px solid #e5d5bd; border-radius: 10px; background: white; }
+
+/* Mini calendar */
+.month-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.month-bar h2 { margin: 0; }
+.month-bar button { width: 44px; height: 44px; font-size: 24px; }
+.grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; }
+.week-names { font-size: 13px; margin-bottom: 4px; }
+button { border: 1px solid #d6c2a3; border-radius: 8px; color: #222; background: white; cursor: pointer; }
+button:hover:enabled { background: #ffedd5; }
+button:disabled { border-color: transparent; color: #8a8a8a; background: #f3f3f3; cursor: default; }
+#days button { height: 44px; padding: 0; font-size: 16px; }
+#days button.selected { color: white; background: #9a3412; }
+.note { margin: 12px 0 0; font-size: 14px; }
+
+/* Results */
+.temp { margin: 4px 0; font-size: 30px; font-weight: bold; }
+.advice { padding: 10px; border-radius: 8px; background: #ffedd5; }
+ul { margin: 0; padding-left: 20px; line-height: 1.8; }
+.error { color: #b00020; font-weight: bold; }
+footer { font-size: 14px; }
+
+@media (max-width: 700px) {
+  main { grid-template-columns: 1fr; gap: 0; }
+}
